@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "description": "VS Code offline VSIX download metadata. Continue is intentionally excluded. Edit this file to add, remove, pin, or change extensions.",
+  "downloadDirectory": ".\\vsix\\microsate-20260703",
+  "extensions": [
+    {
+      "enabled": true,
+      "id": "ms-vscode.cpptools",
+      "publisher": "ms-vscode",
+      "extension": "cpptools",
+      "displayName": "C/C++",
+      "version": "v1.33.2",
+      "targetPlatform": "win32-x64",
+      "fileName": "ms-vscode.cpptools-win32-x64.vsix",
+      "url": "https://github.com/microsoft/vscode-cpptools/releases/download/v1.33.2/cpptools-windows-x64.vsix"
+    },
+    {
+      "enabled": true,
+      "id": "ms-vscode.cpp-devtools",
+      "publisher": "ms-vscode",
+      "extension": "cpp-devtools",
+      "displayName": "C/C++ DevTools",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-vscode.cpp-devtools.vsix",
+      "notes": "Enhanced C/C++ development tools."
+    },
+    {
+      "enabled": true,
+      "id": "ms-vscode.cpptools-extension-pack",
+      "publisher": "ms-vscode",
+      "extension": "cpptools-extension-pack",
+      "displayName": "C/C++ Extension Pack",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-vscode.cpptools-extension-pack.vsix",
+      "notes": "Extension pack metadata. Dependencies should still be downloaded separately for offline install."
+    },
+    {
+      "enabled": true,
+      "id": "ms-vscode.cpptools-themes",
+      "publisher": "ms-vscode",
+      "extension": "cpptools-themes",
+      "displayName": "C/C++ Themes",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-vscode.cpptools-themes.vsix",
+      "notes": "Themes for C/C++ extension."
+    },
+    {
+      "enabled": true,
+      "id": "twxs.cmake",
+      "publisher": "twxs",
+      "extension": "cmake",
+      "displayName": "CMake",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "twxs.cmake.vsix",
+      "notes": "CMake language support."
+    },
+    {
+      "enabled": true,
+      "id": "ms-vscode.cmake-tools",
+      "publisher": "ms-vscode",
+      "extension": "cmake-tools",
+      "displayName": "CMake Tools",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-vscode.cmake-tools.vsix",
+      "notes": "Pulled in by C/C++ Extension Pack; useful for CMake configure/build/debug workflows."
+    },
+    {
+      "enabled": true,
+      "id": "ms-vscode.makefile-tools",
+      "publisher": "ms-vscode",
+      "extension": "makefile-tools",
+      "displayName": "Makefile Tools",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-vscode.makefile-tools.vsix",
+      "notes": "Makefile support."
+    },
+    {
+      "enabled": true,
+      "id": "GrapeCity.gc-excelviewer",
+      "publisher": "GrapeCity",
+      "extension": "gc-excelviewer",
+      "displayName": "Excel Viewer",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "GrapeCity.gc-excelviewer.vsix",
+      "notes": "Excel/CSV viewer."
+    },
+    {
+      "enabled": true,
+      "id": "mhutchie.git-graph",
+      "publisher": "mhutchie",
+      "extension": "git-graph",
+      "displayName": "Git Graph",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "mhutchie.git-graph.vsix",
+      "notes": "Git graph visualization."
+    },
+    {
+      "enabled": true,
+      "id": "huizhou.githd",
+      "publisher": "huizhou",
+      "extension": "githd",
+      "displayName": "Git History Diff",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "huizhou.githd.vsix",
+      "notes": "Git history and diff."
+    },
+    {
+      "enabled": true,
+      "id": "redjue.git-commit-plugin",
+      "publisher": "redjue",
+      "extension": "git-commit-plugin",
+      "displayName": "git-commit-plugin",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "redjue.git-commit-plugin.vsix",
+      "notes": "Generate git commit messages."
+    },
+    {
+      "enabled": true,
+      "id": "ms-python.vscode-pylance",
+      "publisher": "ms-python",
+      "extension": "vscode-pylance",
+      "displayName": "Pylance",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-python.vscode-pylance.vsix",
+      "notes": "Python language server."
+    },
+    {
+      "enabled": true,
+      "id": "ms-python.python",
+      "publisher": "ms-python",
+      "extension": "python",
+      "displayName": "Python",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-python.python.vsix",
+      "notes": "Python language support."
+    },
+    {
+      "enabled": true,
+      "id": "ms-python.vscode-python-envs",
+      "publisher": "ms-python",
+      "extension": "vscode-python-envs",
+      "displayName": "Python Environments",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "ms-python.vscode-python-envs.vsix",
+      "notes": "Python environment/package management."
+    },
+    {
+      "enabled": true,
+      "id": "mechatroner.rainbow-csv",
+      "publisher": "mechatroner",
+      "extension": "rainbow-csv",
+      "displayName": "Rainbow CSV",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "mechatroner.rainbow-csv.vsix",
+      "notes": "CSV/TSV highlighting and tools."
+    },
+    {
+      "enabled": true,
+      "id": "saoudrizwan.claude-dev",
+      "publisher": "saoudrizwan",
+      "extension": "claude-dev",
+      "displayName": "Cline",
+      "version": "latest",
+      "targetPlatform": null,
+      "fileName": "saoudrizwan.claude-dev.vsix",
+      "notes": "Cline AI coding agent. Keep enabled only if allowed by your internal policy."
+    }
+  ]
+}

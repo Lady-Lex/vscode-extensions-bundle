@@ -1,0 +1,19 @@
+# VSIX download output
+vsix/
+vsix-*.tmp
+*.vsix
+
+# Metadata (keep only example.json)
+metadata/*
+!metadata/example.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
